@@ -135,3 +135,8 @@ python3 -m pytest test_slug.py -v
 ## License
 
 MIT
+
+## Changelog
+
+### 1.0.0
+- Initial release with 8 output formats, CamelCase splitting, Unicode normalization, 104 tests
